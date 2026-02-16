@@ -1,0 +1,7 @@
+{
+  "name": "LA FIT - Premier Fitness Hub",
+  "description": "A premium gym website for LA FIT Pune, featuring state-of-the-art equipment, outdoor workout zones, and specialized training programs with a modern Red-Black-White aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
